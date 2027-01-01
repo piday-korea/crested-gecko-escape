@@ -1,0 +1,1 @@
+function stub(n){return A=>{const {THREE,V,S,R}=A;const K=kit(A);S.background=new THREE.Color(0x202028);K.hemi(0xffffff,0x444444,1);const floor=K.box(-20,-1,-20,20,0,20,K.T.concrete());return{title:TITLES[n-2],desc:'제작 중',start:new V(0,R+.01,0),floor,OBJ:[['goal','목표 지점']],obj:{},bounds:[-20,-20,20,20],goal(){return[10,0]},reset(){},check(){return A.G.pos.x>10;}};};}
